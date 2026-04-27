@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<xmi:XMI xmlns:xmi="http://www.omg.org/XMI" xmlns:Clinical="http://www.example.org/ClinicalMonitoring" xmi:version="2.0">
+  <Clinical:Patient age="58" gender="1" cholesterol="300.0" restingBP="104.0" maxHeartRate="84.8" diagnosis="0"/>
+  <Clinical:Patient age="64" gender="1" cholesterol="208.6" restingBP="107.7" maxHeartRate="131.9" diagnosis="1"/>
+  <Clinical:Patient age="66" gender="1" cholesterol="180.0" restingBP="155.4" maxHeartRate="181.3" diagnosis="0"/>
+  <Clinical:Patient age="57" gender="0" cholesterol="157.1" restingBP="134.3" maxHeartRate="202.7" diagnosis="0"/>
+  <Clinical:Patient age="68" gender="1" cholesterol="320.5" restingBP="106.0" maxHeartRate="152.8" diagnosis="0"/>
+  <Clinical:Patient age="53" gender="1" cholesterol="159.4" restingBP="91.0" maxHeartRate="143.4" diagnosis="1"/>
+  <Clinical:Patient age="58" gender="1" cholesterol="289.1" restingBP="116.6" maxHeartRate="152.4" diagnosis="0"/>
+  <Clinical:Patient age="70" gender="1" cholesterol="253.8" restingBP="115.0" maxHeartRate="116.8" diagnosis="1"/>
+  <Clinical:Patient age="51" gender="1" cholesterol="230.9" restingBP="134.2" maxHeartRate="132.4" diagnosis="1"/>
+  <Clinical:Patient age="69" gender="1" cholesterol="225.0" restingBP="154.7" maxHeartRate="132.4" diagnosis="0"/>
+</xmi:XMI>
