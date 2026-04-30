@@ -298,3 +298,5 @@ frob = np.linalg.norm(real_corr.values - syn_corr.values, 'fro')
 print(f"\n  Frobenius norm ||C_real - C_syn||_F = {frob:.4f}  (lower = better)")
 
 print("\n=== ALL DONE ===")
+
+//hehehe
